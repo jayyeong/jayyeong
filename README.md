@@ -30,3 +30,14 @@ KUAD Graduation Exhibition Website · 2024–2026
 - **Frontend** · JavaScript, React, Vue 3, Vite, React Router, Tailwind CSS
 - **Backend** · Java, Spring Boot, Spring Data JPA, MySQL, REST API
 - **Infrastructure** · AWS S3, CloudFront, Route 53, GitHub Actions
+
+## Education
+
+**Pusan National University**  
+B.S. in Computer Science · Feb 2025
+
+## Certifications
+
+- 정보처리기사 · 2022
+- SQLD · 2024
+- 빅데이터분석기사 · 2024
